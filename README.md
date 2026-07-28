@@ -50,4 +50,4 @@ N-Queens/
 
 ## Author
 
-**Arjun Pandit**
+**Rohit goel**
